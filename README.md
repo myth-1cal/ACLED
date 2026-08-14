@@ -34,7 +34,7 @@ It groups events by country-month, flags months that are unusually busy (using I
 
 ## Notes
 
-- Outliers are just defined by volume (`event_count`) — nothing fancy.
-- Uses Logistic Regression mostly because it's quick and easy to read.
+- Outliers are just defined by volume (`event_count`).
+- Uses Logistic Regression for simplicity.
 - Time split is train: < 2017-05-01, test: >= 2017-05-01.
 - Plots a couple of quick charts (countries per month + a correlation heatmap) along the way.
